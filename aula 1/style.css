@@ -1,0 +1,33 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+}
+.container 
+{
+    text-align: center;
+}
+
+.par 
+{
+    background-color: #e3f2fd;
+}
+
+.impar
+{
+    background-color: #5e5b5b;
+}
+
+li
+{
+    padding: 8px;
+    margin: 4px 0;
+}
+
+
